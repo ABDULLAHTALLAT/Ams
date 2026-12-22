@@ -204,7 +204,7 @@ td.wrap{white-space:normal}
 
 /* ==========================  صفحة الدخول  ========================== */
 .auth{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr}
-.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 20% 10%,rgba(16,185,129,.35),transparent 60%),radial-gradient(900px 500px at 90% 90%,rgba(56,189,248,.22),transparent 60%),linear-gradient(160deg,#07101d,#0b1626 55%,#052e26);color:#E5E9F2;padding:48px;display:flex;flex-direction:column;justify-content:space-between}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,rgba(7,16,29,.88),rgba(5,46,38,.72)),var(--img) center/cover no-repeat,#07101d;color:#E5E9F2;padding:48px;display:flex;flex-direction:column;justify-content:space-between}
 .hero svg.track{position:absolute;inset:auto -10% -12% -10%;width:120%;opacity:.5;pointer-events:none}
 .hero h2{font-size:34px;line-height:1.3;font-weight:800;margin:0 0 14px}
 .hero p{color:#9fb0c8;max-width:430px;font-size:15px}
@@ -291,3 +291,16 @@ td.wrap{white-space:normal}
   h2{break-after:avoid}
   @page{margin:12mm}
 }
+
+/* ---------- لمسة عصرية: بانر بصورة + كروت أنعم ---------- */
+.banner{position:relative;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:26px 24px;margin-bottom:18px;border-radius:20px;overflow:hidden;color:#fff;background:linear-gradient(100deg,rgba(7,16,29,.92),rgba(7,16,29,.55)),var(--img) center/cover no-repeat,linear-gradient(135deg,#0b1626,#064e3b);box-shadow:var(--shadow)}
+.banner h1{font-size:26px}
+.banner .sub,.banner .muted{color:#cbd5e1}
+.banner .btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(6px)}
+.banner .btn.pri{background:var(--green);border-color:var(--green);color:#04120d}
+.card{border-radius:18px;box-shadow:0 1px 0 rgba(255,255,255,.03) inset,0 6px 20px rgba(0,0,0,.12)}
+[data-theme=light] .card{box-shadow:0 4px 16px rgba(16,24,40,.06)}
+.btn{border-radius:12px}
+.nav a.on{box-shadow:inset 3px 0 0 var(--green)}
+[dir=rtl] .nav a.on{box-shadow:inset -3px 0 0 var(--green)}
+@media(max-width:760px){.banner{padding:18px 16px;border-radius:16px}.banner h1{font-size:20px}}

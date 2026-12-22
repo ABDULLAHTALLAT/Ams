@@ -4,7 +4,7 @@
 @section('content')
 @php $cfg = config('ams.attendance'); @endphp
 
-<div class="top">
+<div class="banner" style="--img:url('{{ config('ams.images.player') }}')">
   <div class="row" style="flex-wrap:nowrap">
     @include('partials.avatar', ['p' => $player, 'size' => 'lg'])
     <div>

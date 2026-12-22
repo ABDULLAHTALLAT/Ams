@@ -16,6 +16,13 @@ return [
     'coach_name'  => env('AMS_COACH_NAME', 'Coach Amir Badea'),
     'coach_title' => env('AMS_COACH_TITLE', 'Strength & Conditioning · Fitness Coach'),
 
+    // صور الواجهة (Unsplash - ترخيص مجاني). غيّر الروابط براحتك.
+    'images' => [
+        'login'  => 'https://unsplash.com/photos/1-nuy7fD3fw/download?force=true&w=1800',
+        'banner' => 'https://unsplash.com/photos/lAB4lRUKc0Q/download?force=true&w=1600',
+        'player' => 'https://unsplash.com/photos/R9hR2inD8YA/download?force=true&w=1600',
+    ],
+
     // ------------------------------------------------------------
     // الرياضات + مقاييس المباراة الخاصة بكل رياضة
     // كل مقياس: [الاسم بالعربي، طريقة التجميع sum|avg|max|min]

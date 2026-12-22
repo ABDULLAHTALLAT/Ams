@@ -12,7 +12,7 @@
 </head>
 <body>
 <div class="auth">
-  <section class="hero" aria-hidden="true">
+  <section class="hero" aria-hidden="true" style="--img:url('{{ config('ams.images.login') }}')">
     <div class="brand" style="position:relative;z-index:1">
       <div class="logo">AMS</div>
       <div><b style="color:#fff">{{ config('ams.coach_name') }}</b><small style="color:#9fb0c8">{{ config('ams.coach_title') }}</small></div>

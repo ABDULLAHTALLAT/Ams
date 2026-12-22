@@ -10,10 +10,10 @@
   $weeklyBars = array_map(fn ($w) => [$w[0], $w[1] ?? 0], $weekly);
 @endphp
 
-<div class="top">
+<div class="banner" style="--img:url('{{ config('ams.images.banner') }}')">
   <div>
     <h1>أهلاً يا كابتن 👋</h1>
-    <div class="sub">{{ now()->translatedFormat('l j F Y') }}</div>
+    <div class="sub">{{ now()->translatedFormat('l j F Y') }} · {{ $kpi['players'] }} لاعب تحت إشرافك</div>
   </div>
   <div class="row">
     <a class="btn pri" href="{{ route('admin.attendance.index') }}">@include('partials.icon', ['n' => 'check']) سجّل حضور اليوم</a>
